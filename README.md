@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0412-fizz-buzz](https://github.com/nibrasmuhammed369/leetcode-solutions/tree/main/0412-fizz-buzz/) | Easy |
+| [1952-three-divisors](https://github.com/nibrasmuhammed369/leetcode-solutions/tree/main/1952-three-divisors/) | Easy |
 | [2235-add-two-integers](https://github.com/nibrasmuhammed369/leetcode-solutions/tree/main/2235-add-two-integers/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/nibrasmuhammed369/leetcode-solutions/tree/main/2413-smallest-even-multiple/) | Easy |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/nibrasmuhammed369/leetcode-solutions/tree/main/2455-average-value-of-even-numbers-that-are-divisible-by-three/) | Easy |
@@ -26,6 +27,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1952-three-divisors](https://github.com/nibrasmuhammed369/leetcode-solutions/tree/main/1952-three-divisors/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/nibrasmuhammed369/leetcode-solutions/tree/main/2413-smallest-even-multiple/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -44,4 +46,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/nibrasmuhammed369/leetcode-solutions/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1952-three-divisors](https://github.com/nibrasmuhammed369/leetcode-solutions/tree/main/1952-three-divisors/) | Easy |
+## Prime Factorization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1952-three-divisors](https://github.com/nibrasmuhammed369/leetcode-solutions/tree/main/1952-three-divisors/) | Easy |
+## Sieve Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1952-three-divisors](https://github.com/nibrasmuhammed369/leetcode-solutions/tree/main/1952-three-divisors/) | Easy |
 <!---LeetCode Topics End-->
