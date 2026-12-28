@@ -1,0 +1,16 @@
+/**
+ * @param {number} n
+ * @return {number}
+ */
+var subtractProductAndSum = function(n) {
+    let sum = 0 ;
+    let product = 1;
+    while(n>0){
+        let lastDigit = n % 10;
+        sum = sum + lastDigit;
+        product = product * lastDigit;
+        n = Math.trunc(n / 10);
+    }
+    return product - sum
+
+};
