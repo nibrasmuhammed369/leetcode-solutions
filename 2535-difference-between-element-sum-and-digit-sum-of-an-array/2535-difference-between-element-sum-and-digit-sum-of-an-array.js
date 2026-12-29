@@ -7,9 +7,10 @@ var differenceOfSum = function(nums) {
     let digitSum = 0;
     for(let num of nums){
         elementSum += num;
-        while(num>0){
-            digitSum += num % 10;
-            num = Math.trunc(num/10)
+        let current = num;
+        while(current>0){
+            digitSum += current % 10;
+            current = Math.trunc(current/10)
         }
     }
     return Math.abs(elementSum - digitSum)
