@@ -18,6 +18,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/nibrasmuhammed369/leetcode-solutions/tree/main/2455-average-value-of-even-numbers-that-are-divisible-by-three/) | Easy |
 | [2469-convert-the-temperature](https://github.com/nibrasmuhammed369/leetcode-solutions/tree/main/2469-convert-the-temperature/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/nibrasmuhammed369/leetcode-solutions/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
+| [3099-harshad-number](https://github.com/nibrasmuhammed369/leetcode-solutions/tree/main/3099-harshad-number/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
